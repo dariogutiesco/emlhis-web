@@ -1,16 +1,66 @@
-QUÉ SUBIR Y DÓNDE
-=================
+EMLHIS - ACTUALIZACION 2
+========================
+1 de diciembre de 2026
 
-Descomprime el zip. En el primer nivel hay CINCO cosas:
+SON 2 ARCHIVOS HTML + 8 FOTOS NUEVAS.
+styles.css NO cambia. No hace falta volver a subirlo.
 
-  index.html      <- archivo
-  styles.css      <- archivo
-  barcelona/      <- carpeta
-  madrid/         <- carpeta
-  img/            <- carpeta
 
-Arrástralas LAS CINCO A LA VEZ a la RAÍZ del repositorio, en
-GitHub -> Add file -> Upload files. No abras las carpetas: GitHub
-respeta las rutas, sobrescribe lo que coincide y no borra nada.
+QUE SUBIR Y DONDE
+-----------------
 
-Incluye TODO lo pendiente desde el 5 de octubre.
+A la RAIZ del repositorio:
+   index.html                 <-- reemplaza el que ya esta
+
+Dentro de  encuentros/ :
+   encuentros/index.html      <-- reemplaza el que ya esta
+
+Dentro de  img/encuentros/ :  (son 8 ficheros NUEVOS, no reemplazan nada)
+   2026-barcelona-campus42-1-mini.jpg
+   2026-barcelona-campus42-1-full.jpg
+   2026-barcelona-campus42-2-mini.jpg
+   2026-barcelona-campus42-2-full.jpg
+   2026-barcelona-campus42-3-mini.jpg
+   2026-barcelona-campus42-3-full.jpg
+   2026-barcelona-campus42-4-mini.jpg
+   2026-barcelona-campus42-4-full.jpg
+
+OJO: hay DOS archivos llamados index.html.
+  - El suelto de aqui arriba   -> va a la raiz.
+  - El de dentro de encuentros/ -> va dentro de encuentros/.
+
+
+QUE CAMBIA
+----------
+
+1. HOME (index.html)
+   - El titulo "Agenda / Programa 2026" ahora dice solo "Actividades".
+   - La fila del 19 de noviembre pasa de "Taller" a "Celebrado",
+     el boton pasa de "Ver Barcelona" a "Ver fotos" y ahora lleva a
+     la galeria nueva (encuentros/#campus42-2026).
+   - Las 3 filas y sus 3 enlaces se quedan como estaban.
+
+2. ENCUENTROS (encuentros/index.html)
+   - El bloque de Campus 42 ya no es "proximo evento": ahora es una
+     galeria con las 4 fotos del 19 de noviembre, con el mismo formato
+     que Madrid y que Espai Lidera.
+   - Se quito el boton "Reserva tu plaza" de ese bloque, porque el
+     evento ya paso.
+   - El boton "Reserva tu plaza" de la cabecera apuntaba al evento de
+     Campus 42 (ya celebrado). Ahora apunta al calendario de Luma,
+     igual que en el resto de paginas.
+
+3. FOTOS
+   Vienen de la carpeta "Campus 42" del Drive de Mariana.
+   Las 3 y 4 van recortadas en horizontal a proposito: en vertical la
+   rejilla solo ensenaba el techo.
+   Sin metadatos (se quito el EXIF, incluida cualquier geolocalizacion).
+
+
+PENDIENTE
+---------
+- El premio de Cultura de Paz: faltan los datos.
+- La pagina barcelona/ sigue siendo la de un evento ya celebrado y
+  sigue vendiendo plazas. Hay que decidir que hacer con ella.
+- La foto "EMLHIS_selfie_HD.png" del Drive pesa 13 MB y no se pudo
+  descargar; si la quieren, hay que bajarla a mano.
