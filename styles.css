@@ -520,3 +520,12 @@ section[id]{scroll-margin-top:92px}
 .lb-x{top:16px;right:16px}
 .lb-prev{left:12px;top:50%;transform:translateY(-50%)}
 .lb-next{right:12px;top:50%;transform:translateY(-50%)}
+
+/* ── Filas de encuentro sin columna de fecha ────────────────────── */
+.ev.nofecha{grid-template-columns:112px 1fr auto}
+@media(max-width:840px){
+  .ev.nofecha{grid-template-columns:1fr}
+  .ev.nofecha .tag{grid-column:1;grid-row:1}
+  .ev.nofecha > span:not([class]){grid-column:1;grid-row:2;margin-top:10px}
+  .ev.nofecha .go{grid-column:1;grid-row:3}
+}
